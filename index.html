@@ -4,6 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SHAMSUDHEEN M - Driving Instructor | Al Ain, UAE</title>
+
+    <!-- Open Graph / WhatsApp Link Preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://shamsu.s.gy/al-ain-instructor">
+    <meta property="og:title" content="SHAMSUDHEEN M — Driving Instructor in Al Ain, UAE">
+    <meta property="og:description" content="Patient, structured beginner lessons, yard & parking practice, road test preparation, and refresher classes in Al Ain.">
+    <meta property="og:image" content="https://i.ibb.co/Tqr4KPND/img.png">
+    <meta property="og:image:alt" content="SHAMSUDHEEN M Driving Instructor Al Ain Preview">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SHAMSUDHEEN M — Driving Instructor in Al Ain, UAE">
+    <meta name="twitter:description" content="Patient, structured driving lessons & Al Ain road test preparation.">
+    <meta name="twitter:image" content="https://i.ibb.co/Tqr4KPND/img.png">
+
     <style>
         :root {
             --primary: #0f172a;
@@ -13,6 +28,7 @@
             --card-bg: #ffffff;
             --text-dark: #1e293b;
             --text-muted: #64748b;
+            --border: #e2e8f0;
             --whatsapp: #16a34a;
         }
         * {
@@ -32,23 +48,24 @@
             margin: 0 auto;
             background: var(--card-bg);
             min-height: 100vh;
-            box-shadow: 0 0 30px rgba(0,0,0,0.05);
+            box-shadow: 0 0 30px rgba(15, 23, 42, 0.06);
         }
         .navbar {
             background: var(--primary);
             color: #fff;
-            padding: 15px 20px;
+            padding: 14px 20px;
             display: flex;
             justify-content: space-between;
             align-items: center;
             position: sticky;
             top: 0;
             z-index: 100;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.08);
         }
         .nav-brand {
             font-weight: 700;
-            font-size: 16px;
-            letter-spacing: 0.5px;
+            font-size: 15.5px;
+            letter-spacing: 0.3px;
             display: flex;
             align-items: center;
             gap: 8px;
@@ -57,7 +74,7 @@
             background: var(--accent);
             color: #fff;
             text-decoration: none;
-            padding: 6px 14px;
+            padding: 7px 14px;
             border-radius: 20px;
             font-size: 13px;
             font-weight: 600;
@@ -65,25 +82,20 @@
         .hero {
             background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
             color: #fff;
-            padding: 40px 20px 50px;
+            padding: 40px 20px 44px;
             text-align: center;
-            border-bottom-left-radius: 30px;
-            border-bottom-right-radius: 30px;
+            border-bottom-left-radius: 28px;
+            border-bottom-right-radius: 28px;
         }
         .profile-avatar {
-            width: 115px;
-            height: 115px;
+            width: 112px;
+            height: 112px;
             border-radius: 50%;
             background: #fff;
-            color: var(--primary);
-            margin: 0 auto 15px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 40px;
-            border: 4px solid rgba(56, 189, 248, 0.5);
+            margin: 0 auto 16px;
+            border: 4px solid rgba(186, 230, 253, 0.55);
             overflow: hidden;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+            box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
         }
         .profile-avatar img {
             width: 100%;
@@ -94,22 +106,27 @@
         .hero h1 {
             font-size: 25px;
             font-weight: 700;
-            margin-bottom: 5px;
-            letter-spacing: 0.5px;
+            letter-spacing: 0.4px;
+            margin-bottom: 4px;
         }
         .hero .subtitle {
             color: #bae6fd;
             font-size: 15px;
             font-weight: 500;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
         }
-        .location-pill {
-            display: inline-block;
-            background: rgba(255,255,255,0.12);
-            padding: 5px 14px;
+        .meta-row {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-bottom: 22px;
+        }
+        .meta-pill {
+            background: rgba(255, 255, 255, 0.12);
+            padding: 5px 13px;
             border-radius: 20px;
             font-size: 13px;
-            margin-bottom: 22px;
         }
         .hero-buttons {
             display: flex;
@@ -120,18 +137,19 @@
         .btn {
             display: inline-flex;
             align-items: center;
+            justify-content: center;
             gap: 6px;
-            padding: 11px 18px;
+            padding: 11px 17px;
             border-radius: 12px;
             font-size: 14px;
             font-weight: 600;
             text-decoration: none;
             cursor: pointer;
             border: none;
-            transition: transform 0.2s;
+            transition: transform 0.15s ease;
         }
         .btn:active {
-            transform: scale(0.96);
+            transform: scale(0.97);
         }
         .btn-wa {
             background: var(--whatsapp);
@@ -142,19 +160,19 @@
             color: var(--primary);
         }
         .btn-save {
-            background: rgba(255,255,255,0.15);
+            background: rgba(255, 255, 255, 0.15);
             color: #fff;
-            border: 1px solid rgba(255,255,255,0.3);
+            border: 1px solid rgba(255, 255, 255, 0.3);
         }
         .section {
-            padding: 30px 20px;
-            border-bottom: 1px solid #e2e8f0;
+            padding: 28px 20px;
+            border-bottom: 1px solid var(--border);
         }
         .section-title {
-            font-size: 19px;
+            font-size: 18px;
             font-weight: 700;
             color: var(--primary);
-            margin-bottom: 15px;
+            margin-bottom: 14px;
             display: flex;
             align-items: center;
             gap: 8px;
@@ -170,33 +188,33 @@
         .service-grid {
             display: grid;
             grid-template-columns: 1fr;
-            gap: 14px;
+            gap: 12px;
         }
         .service-card {
             background: var(--bg);
-            padding: 16px;
+            padding: 15px;
             border-radius: 14px;
             display: flex;
             align-items: flex-start;
-            gap: 14px;
-            border: 1px solid #e2e8f0;
+            gap: 13px;
+            border: 1px solid var(--border);
         }
         .service-icon {
             background: var(--accent-light);
             color: var(--accent);
-            width: 42px;
-            height: 42px;
-            border-radius: 12px;
+            width: 40px;
+            height: 40px;
+            border-radius: 11px;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 20px;
+            font-size: 19px;
             flex-shrink: 0;
         }
         .service-card h3 {
-            font-size: 15.5px;
+            font-size: 15px;
             color: var(--primary);
-            margin-bottom: 4px;
+            margin-bottom: 3px;
         }
         .service-card p {
             font-size: 13.5px;
@@ -205,17 +223,18 @@
         .highlights {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
-            gap: 12px;
+            gap: 11px;
         }
         .highlight-item {
             background: #f0f9ff;
             padding: 14px;
             border-radius: 12px;
             text-align: center;
+            border: 1px solid #dbeafe;
         }
         .highlight-icon {
-            font-size: 22px;
-            margin-bottom: 6px;
+            font-size: 21px;
+            margin-bottom: 5px;
             display: block;
         }
         .highlight-item h4 {
@@ -228,12 +247,12 @@
         }
         .enquiry-box {
             background: var(--bg);
-            padding: 20px;
+            padding: 18px;
             border-radius: 16px;
-            border: 1px solid #e2e8f0;
+            border: 1px solid var(--border);
         }
         .form-group {
-            margin-bottom: 14px;
+            margin-bottom: 13px;
         }
         .form-group label {
             display: block;
@@ -265,20 +284,53 @@
             justify-content: center;
             gap: 8px;
         }
+        .referral-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #f0f9ff 100%);
+            border: 1px solid #dbeafe;
+            border-radius: 16px;
+            padding: 20px 18px;
+            text-align: center;
+        }
+        .referral-card h3 {
+            font-size: 16.5px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 6px;
+        }
+        .referral-card p {
+            font-size: 13.5px;
+            color: var(--text-muted);
+            margin-bottom: 16px;
+            max-width: 420px;
+            margin-left: auto;
+            margin-right: auto;
+        }
         .footer {
             background: var(--primary);
             color: #94a3b8;
             text-align: center;
-            padding: 25px 20px;
-            font-size: 13px;
+            padding: 22px 20px;
+            font-size: 12.5px;
         }
-        .share-link {
-            color: #38bdf8;
-            text-decoration: none;
-            font-weight: 600;
-            display: inline-block;
-            margin-bottom: 10px;
-            cursor: pointer;
+        .toast {
+            position: fixed;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%) translateY(20px);
+            background: #0f172a;
+            color: #fff;
+            padding: 10px 16px;
+            border-radius: 10px;
+            font-size: 13px;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.25s ease;
+            z-index: 999;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        }
+        .toast.show {
+            opacity: 1;
+            transform: translateX(-50%) translateY(0);
         }
     </style>
 </head>
@@ -286,30 +338,29 @@
 
 <div class="container">
     <nav class="navbar">
-        <div class="nav-brand">
-            Drive Safe 🚗
-        </div>
+        <div class="nav-brand">Drive Safe 🚗 Al Ain</div>
         <a href="#book" class="nav-cta">Book Class</a>
     </nav>
 
     <header class="hero">
         <div class="profile-avatar">
-            <img src="https://i.ibb.co/27gGjHNF/IMG-20261220-152540.jpg" alt="SHAMSUDHEEN M">
+            <img src="https://i.ibb.co/60xGwmdF/SH001.jpg" alt="SHAMSUDHEEN M">
         </div>
         <h1>SHAMSUDHEEN M</h1>
         <p class="subtitle">Professional Driving Instructor</p>
-        <div class="location-pill">
-            📍 Al Ain, Abu Dhabi, UAE
+        <div class="meta-row">
+            <span class="meta-pill">📍 Al Ain, Abu Dhabi, UAE</span>
+            <span class="meta-pill">📞 +971 54 542 9409</span>
         </div>
 
         <div class="hero-buttons">
-            <a href="https://wa.me/971545429409?text=Hello%20SHAMSUDHEEN%20M,%20I%20would%20like%20to%20enquire%20about%20driving%20classes%20in%20Al%20Ain." target="_blank" class="btn btn-wa">
+            <a href="https://wa.me/971545429409?text=Hello%20SHAMSUDHEEN%20M%2C%20I%20would%20like%20to%20enquire%20about%20driving%20classes%20in%20Al%20Ain." target="_blank" rel="noopener" class="btn btn-wa">
                 💬 WhatsApp
             </a>
             <a href="tel:+971545429409" class="btn btn-call">
                 📞 Call Now
             </a>
-            <button onclick="downloadVCard()" class="btn btn-save">
+            <button onclick="downloadVCard()" class="btn btn-save" type="button">
                 📇 Save Contact
             </button>
         </div>
@@ -318,7 +369,7 @@
     <section class="section">
         <h2 class="section-title">ℹ️ About My Training</h2>
         <p class="about-text">
-            Learning to drive becomes easy when you have the right guidance. I provide patient, friendly, and step-by-step driving lessons tailored to your comfort level. Whether you are a complete beginner or preparing for your final road test in Al Ain, my focus is on building your confidence and ensuring safe driving habits.
+            Learning to drive becomes easier with calm, structured guidance. I provide patient, step-by-step driving lessons tailored to your pace—focusing on safe driving habits, road awareness, and building real confidence behind the wheel in Al Ain.
         </p>
     </section>
 
@@ -329,15 +380,15 @@
                 <div class="service-icon">🚦</div>
                 <div>
                     <h3>Beginner Driving Lessons</h3>
-                    <p>Step-by-step basic vehicle control, steering, lane discipline, and traffic rules for new learners.</p>
+                    <p>Step-by-step vehicle control, mirror checks, lane discipline, and UAE traffic rules.</p>
                 </div>
             </div>
 
             <div class="service-card">
                 <div class="service-icon">🅿️</div>
                 <div>
-                    <h3>Yard & Parking Training</h3>
-                    <p>Focused practice on parallel parking, garage parking, hill start, and emergency braking.</p>
+                    <h3>Yard &amp; Parking Training</h3>
+                    <p>Focused practice on parallel parking, garage parking, hill starts, and controlled braking.</p>
                 </div>
             </div>
 
@@ -345,7 +396,7 @@
                 <div class="service-icon">🛣️</div>
                 <div>
                     <h3>Al Ain Road Test Preparation</h3>
-                    <p>Practical training on Al Ain roads, roundabouts, and test routes to help you pass with confidence.</p>
+                    <p>Practical coaching on Al Ain roundabouts, merging zones, and test-style routes.</p>
                 </div>
             </div>
 
@@ -353,7 +404,7 @@
                 <div class="service-icon">🔄</div>
                 <div>
                     <h3>Refresher Classes</h3>
-                    <p>Confidence-building sessions for UAE license holders who need practice before driving alone.</p>
+                    <p>Confidence-building sessions for UAE license holders returning to regular city driving.</p>
                 </div>
             </div>
         </div>
@@ -365,7 +416,7 @@
             <div class="highlight-item">
                 <span class="highlight-icon">⏰</span>
                 <h4>Flexible Timing</h4>
-                <span>Morning & Evening slots</span>
+                <span>Morning &amp; evening slots</span>
             </div>
             <div class="highlight-item">
                 <span class="highlight-icon">📍</span>
@@ -374,8 +425,8 @@
             </div>
             <div class="highlight-item">
                 <span class="highlight-icon">🤝</span>
-                <h4>Calm & Patient</h4>
-                <span>Stress-free learning</span>
+                <h4>Calm &amp; Patient</h4>
+                <span>Zero-pressure coaching</span>
             </div>
             <div class="highlight-item">
                 <span class="highlight-icon">🗣️</span>
@@ -396,7 +447,7 @@
                 <label for="courseType">Training Type</label>
                 <select id="courseType" class="form-control">
                     <option value="Beginner Driving Classes">Beginner Driving Classes</option>
-                    <option value="Yard & Parking Practice">Yard & Parking Practice</option>
+                    <option value="Yard & Parking Practice">Yard &amp; Parking Practice</option>
                     <option value="Final Road Test Preparation">Final Road Test Preparation</option>
                     <option value="Refresher Course">Refresher Course</option>
                 </select>
@@ -405,43 +456,84 @@
                 <label for="studentArea">Your Area in Al Ain</label>
                 <input type="text" id="studentArea" class="form-control" placeholder="e.g. Al Jimi, Town Center, Zakher...">
             </div>
-            <button onclick="sendWhatsAppEnquiry()" class="submit-btn">
+            <button onclick="sendWhatsAppEnquiry()" class="submit-btn" type="button">
                 💬 Send Enquiry on WhatsApp
             </button>
         </div>
     </section>
 
+    <section class="section" id="refer">
+        <div class="referral-card">
+            <h3>Know someone who wants to learn driving?</h3>
+            <p>Refer a friend or family member — share my contact details on WhatsApp in one tap.</p>
+            <a id="waShareBtn" href="#" target="_blank" rel="noopener" class="btn btn-wa">
+                💬 Refer on WhatsApp
+            </a>
+        </div>
+    </section>
+
     <footer class="footer">
-        <a class="share-link" onclick="shareWebsite()">🔗 Share This Website Link</a>
-        <p>© 2026 SHAMSUDHEEN M - Driving Instructor, Al Ain, UAE</p>
+        <p>© 2026 SHAMSUDHEEN M — Driving Instructor, Al Ain, UAE</p>
     </footer>
 </div>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
 
 <script>
     const instructorInfo = {
         name: "SHAMSUDHEEN M",
         phone: "971545429409",
-        displayPhone: "+971545429409",
+        displayPhone: "+971 54 542 9409",
         city: "Al Ain",
-        country: "UAE"
+        country: "UAE",
+        shortUrl: "https://shamsu.s.gy/al-ain-instructor"
     };
 
-    function downloadVCard() {
-        const vcard = `BEGIN:VCARD
-VERSION:3.0
-FN:${instructorInfo.name}
-TITLE:Driving Instructor - Al Ain
-TEL;TYPE=CELL,VOICE:${instructorInfo.displayPhone}
-ADR;TYPE=WORK:;;;${instructorInfo.city};;;${instructorInfo.country}
-END:VCARD`;
+    const referralMessage =
+`Looking to learn driving in Al Ain? I recommend:
 
-        const blob = new Blob([vcard], { type: "text/vcard" });
+*${instructorInfo.name}*
+Professional Driving Instructor
+${instructorInfo.city}, ${instructorInfo.country}
+
+${instructorInfo.displayPhone}
+${instructorInfo.shortUrl}`;
+
+    document.addEventListener("DOMContentLoaded", () => {
+        document.getElementById("waShareBtn").href =
+            `https://wa.me/?text=${encodeURIComponent(referralMessage)}`;
+    });
+
+    function showToast(msg) {
+        const toast = document.getElementById("toast");
+        toast.textContent = msg;
+        toast.classList.add("show");
+        clearTimeout(window._toastTimer);
+        window._toastTimer = setTimeout(() => toast.classList.remove("show"), 2400);
+    }
+
+    function downloadVCard() {
+        const vcard = [
+            "BEGIN:VCARD",
+            "VERSION:3.0",
+            `FN:${instructorInfo.name}`,
+            "TITLE:Professional Driving Instructor - Al Ain",
+            `TEL;TYPE=CELL,VOICE:${instructorInfo.displayPhone.replace(/\s+/g, "")}`,
+            `URL:${instructorInfo.shortUrl}`,
+            `ADR;TYPE=WORK:;;;${instructorInfo.city};;;${instructorInfo.country}`,
+            "END:VCARD"
+        ].join("\r\n");
+
+        const blob = new Blob([vcard], { type: "text/vcard;charset=utf-8" });
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
         a.href = url;
         a.download = "SHAMSUDHEEN_M_AlAin.vcf";
+        document.body.appendChild(a);
         a.click();
+        a.remove();
         URL.revokeObjectURL(url);
+        showToast("Contact card (.vcf) downloaded");
     }
 
     function sendWhatsAppEnquiry() {
@@ -449,22 +541,15 @@ END:VCARD`;
         const cType = document.getElementById("courseType").value;
         const sArea = document.getElementById("studentArea").value.trim() || "Al Ain";
 
-        const message = `Hello ${instructorInfo.name},%0A%0AI would like to enquire about driving classes:%0A*Name:* ${encodeURIComponent(sName)}%0A*Course:* ${encodeURIComponent(cType)}%0A*Location:* ${encodeURIComponent(sArea)}`;
+        const message =
+`Hello ${instructorInfo.name},
 
-        window.open(`https://wa.me/${instructorInfo.phone}?text=${message}`, "_blank");
-    }
+I would like to enquire about driving classes:
+*Name:* ${sName}
+*Course:* ${cType}
+*Location:* ${sArea}`;
 
-    function shareWebsite() {
-        if (navigator.share) {
-            navigator.share({
-                title: `${instructorInfo.name} - Driving Instructor in Al Ain`,
-                text: 'Check out my driving training services in Al Ain:',
-                url: window.location.href
-            });
-        } else {
-            navigator.clipboard.writeText(window.location.href);
-            alert("Website link copied!");
-        }
+        window.open(`https://wa.me/${instructorInfo.phone}?text=${encodeURIComponent(message)}`, "_blank", "noopener");
     }
 </script>
 
